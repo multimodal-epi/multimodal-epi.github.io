@@ -9,28 +9,40 @@ redirect_from:
 
 {% include base_path %}
 
-Education
+# Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* **University of California, Davis**
+  * **PhD in Public Health Sciences, Expected 2028**
+  * **MPH, Epidemiology Track, 2020**
+    Thesis: Piloting an Emergency Preparedness Gap Analysis for Long-Term Care Facilities in Yolo County <br>
+    Advisor: Jeffrey Hoch, PhD
+* **Bachelor of Science, Global Disease Biology, 2019**
+    Graduated with High Honors, Regents Scholar, University Honors Program Scholar, GDB Prize Recipient<br>
+    Thesis: An Informed Review of the Public Health Response to a Countywide Norovirus Outbreak in Schools–California, 2017<br>
+    Advisor: Karen Shapiro, DVM, MPVM, Site Advisor: Haydee Dabritz, PhD
 
-Work experience
+# Research Spaces
+* **UC Davis Reach Equity T32 Fellow**
+* **CalVIP Research Assistant**
+* **Brazil Lab Research Assistant**
+* **Central Valley AIDS Education and Training Center**
+
+# Workplaces
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
+* **Health Equity Research Scientist**
+  * California Department of Public Health
   * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+  * Public Health Events: COVID-19, Mpox
 
-* Fall 2015: Research Assistant
-  * GitHub University
+* **CSTE Applied Epidemiology Fellow**
+  * California Department of Public Health
   * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+  * Public Health Events: COVID-19, Mpox, Multinational outbreak of Hepatitis A in berries
 
-* Summer 2015: Research Assistant
-  * GitHub University
+* **Community Health Assistant**
+  * County of Yolo, Health and Human Services Agency
   * Duties included: Tagging issues
-  * Supervisor: Professor Git
+  * Public Health Events: Norovirus Multi-school outbreak
   
 Skills
 ======
