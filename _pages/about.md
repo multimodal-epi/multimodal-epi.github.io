@@ -7,9 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
+# Welcome!
+Welcome to Jason R. Singson's personal research page! Jason R. Singson is an applied epidemiologist trained in Emergency Preparedness, Infectious Disease, Health Equity, and Community Research. With over 8 years of experience at local and state health department combined with over 5 years of applied epidmeiology experience, Mr. Singson brings a great deal of expertise into the world of public health, epidemiology, and government. Through his personal and community experiences with COVID-19, he took an active role in organizing for policies that promote a healthier Filipino community here back in the Filipinos and abroad through [Kapwa Health Collective](https://instagram.com/kapwahealthsf). He plays an active role in shaping the practices of Applied Epidemiology through the Council of State and Territorial Epidemiologists.
 
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+His methods and data are grounded through his Filipino community, Catholic social teaching and liberation theology, allyship and solidarity, and social justice in the hopes of creating a society that serves and benefits all. In his free time, you can see him bowling, experimenting with different coffee beans, and starting a track and field race.
+
+He holds the golden rule of track and field starters in all aspects of life: "No athlete is allowed to gain an unfair advantage, and no athlete should have to suffer an unfair disadvantage."
 
 A data-driven personal website
 ======
