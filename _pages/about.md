@@ -21,7 +21,7 @@ I adopted the moniker "multimodal-epi" as a result of my wildly growing skillset
 I am involved in several research projects across several areas and disciplines. 
 
 * Graduate Work
-  * QE/Dissertastion: Fatal and Nonfatal Legal Interventions and Interactions with Police among Asian, Native Hawaiian, and Pacific Islanders in the United States
+  * QE/Dissertation: Fatal and Nonfatal Legal Interventions and Interactions with Police among Asian, Native Hawaiian, and Pacific Islanders in the United States
   * Area-Based Indices and their use among ANHPI Populations (supervising: Prof. Noli Brazil)
 * Affiliated Projects:
   * California Violence Intervention Program Research Subcommittee
