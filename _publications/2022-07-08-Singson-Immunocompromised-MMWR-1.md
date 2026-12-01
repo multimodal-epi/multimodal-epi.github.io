@@ -1,6 +1,6 @@
 ---
 title: "Factors Associated with Severe Outcomes Among Immunocompromised Adults Hospitalized for COVID-19 — COVID-NET, 10 States, March 2020–February 2022"
-leadauthor: Jason Robert C. Singson
+contributedhow: Lead and Corresponding Author
 collection: publications
 category: manuscripts
 permalink: /publication/2022-07-08-Singson-Immunocompromised-MMWR-1
