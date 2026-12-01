@@ -38,5 +38,26 @@
     {% if post.date %}<p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {{ post.date | date: '%B %d, %Y' }}</p>{% endif %}
     {% if post.venue %}<p class="archive__item-excerpt" itemprop="description">{{post.type}}, {{ post.venue }},  {{post.location}}</p>{% endif %}
     {% if post.excerpt %}<div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>{% endif %}
+
+      {% assign block = "" %}
+{% if include.siteurl %}
+{% capture block %}{{ block }}<a href="{{ include.siteurl }}">Link to Event</a> | {% endcapture %}
+{% endif %}
+{% if include.paperurl %}
+{% capture block %}{{ block }}<a href="{{ include.paperurl }}">Download Paper</a> | {% endcapture %}
+{% endif %}
+{% if include.slidesurl %}
+{% capture block %}{{ block }}<a href="{{ include.slidesurl }}">Download Slides</a> | {% endcapture %}
+{% endif %}
+{% if include.bibtexurl %}
+{% capture block %}{{ block }}<a href="{{ include.bibtexurl }}">Download BibTeX</a> | {% endcapture %}
+{% endif %}
+<!-- If we have a block, display it after removing the pipe -->
+{% if block.size > 0 %}
+{% assign length = block.size | minus: 3 %}
+{{ block | slice: 0, length }}
+{% endif %}
+
+
   </article>
 </div>
