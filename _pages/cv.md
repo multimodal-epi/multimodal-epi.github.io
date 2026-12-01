@@ -35,17 +35,19 @@ redirect_from:
 <hr> 
 * **Health Equity Research Scientist**
   * California Department of Public Health
-  * Duties includes: Updates and improvements to template
+    * Research Areas: Justice involvement/criminal-legal system, Workforce Representation
+  * Duties includes: Survey analysis, bill analysis, advising on methodologies and data collection policies, health equity indicators, section webiste
   * Public Health Events: COVID-19, Mpox
 
 * **CSTE Applied Epidemiology Fellow**
   * California Department of Public Health
-  * Duties included: Merging pull requests
+  * Research Areas: MIS-C, health equity, disability and immunocompromised populations 
+  * Duties included: MIS-C Data Reporting, data management, questionnaire development, outbreak response
   * Public Health Events: COVID-19, Mpox, Multinational outbreak of Hepatitis A in berries
 
 * **Community Health Assistant**
   * County of Yolo, Health and Human Services Agency
-  * Duties included: Tagging issues
+  * Duties included: Infectious disease case investigations, health officer newsletters, flu-loan reporting program, PHAB Accreditation Surveys
   * Public Health Events: Norovirus Multi-school outbreak
   
 Skills

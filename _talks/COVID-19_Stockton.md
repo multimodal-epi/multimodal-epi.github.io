@@ -6,7 +6,7 @@ permalink: /talks/COVID-19_Stockton
 venue: "Centers for Disease Control and Prevention, Advanced Molecular Detection"
 date: 2021-07-02
 location: "Stockton, CA (virtual)"
-url: 'https://risestockton.org/events/2021/6/29/209-aapi-covid-19-impact-townhall'
+link: 'https://risestockton.org/events/2021/6/29/209-aapi-covid-19-impact-townhall'
 ---
 
 Discussed the need for data disaggregation and culturally competent and culturally relevant solutions to address health impacts of COVID-19 on AAPI populations.
