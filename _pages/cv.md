@@ -13,12 +13,13 @@ redirect_from:
 <hr>
 * **University of California, Davis**
   * **PhD in Public Health Sciences, Expected 2028**
+    Emphasis in Computational Social Science
   * **MPH, Epidemiology Track, 2020** <br>
-    Thesis: Piloting an Emergency Preparedness Gap Analysis for Long-Term Care Facilities in Yolo County <br>
+    Thesis: [Piloting an Emergency Preparedness Gap Analysis for Long-Term Care Facilities in Yolo County](https://tinyurl.com/singson-mph-practicum)<br>
     Advisor: Jeffrey Hoch, PhD, Site Advisor: Susan Hensley, MPH, CPH
   * **Bachelor of Science, Global Disease Biology, 2019**<br>
     Graduated with High Honors, Regents Scholar, University Honors Program Scholar, GDB Prize Recipient<br>
-    Thesis: An Informed Review of the Public Health Response to a Countywide Norovirus Outbreak in Schools–California, 2017<br>
+    Thesis: [An Informed Review of the Public Health Response to a Countywide Norovirus Outbreak in Schools–California, 2017](https://tinyurl.com/norovirus-case-study-yolo)<br>
     Advisor: Karen Shapiro, DVM, MPVM, Site Advisor: Haydee Dabritz, PhD
 
 # Current Research Spaces
