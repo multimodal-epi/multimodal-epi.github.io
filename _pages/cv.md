@@ -10,25 +10,29 @@ redirect_from:
 {% include base_path %}
 
 # Education
-======
+<hr>
 * **University of California, Davis**
   * **PhD in Public Health Sciences, Expected 2028**
-  * **MPH, Epidemiology Track, 2020**
+  * **MPH, Epidemiology Track, 2020** <br>
     Thesis: Piloting an Emergency Preparedness Gap Analysis for Long-Term Care Facilities in Yolo County <br>
     Advisor: Jeffrey Hoch, PhD
-  * **Bachelor of Science, Global Disease Biology, 2019**
+  * **Bachelor of Science, Global Disease Biology, 2019**<br>
     Graduated with High Honors, Regents Scholar, University Honors Program Scholar, GDB Prize Recipient<br>
     Thesis: An Informed Review of the Public Health Response to a Countywide Norovirus Outbreak in Schools–California, 2017<br>
     Advisor: Karen Shapiro, DVM, MPVM, Site Advisor: Haydee Dabritz, PhD
 
-# Research Spaces
-* **UC Davis Reach Equity T32 Fellow**
+# Current Research Spaces
+* **UC Davis ReACH Equity T32 Fellow**
+  * Affiliated with the Betty Irene Moore School of Nursing
+  * 
 * **CalVIP Research Assistant**
+*   Affiliated with the Center for Violence Prevention
 * **Brazil Lab Research Assistant**
-* **Central Valley AIDS Education and Training Center**
+* **Center for Poverty and Inequality Research**
+  * Nominated by Prof. Noli Brazil and Prof. Michelle Ko for participation
 
 # Workplaces
-======
+<hr>
 * **Health Equity Research Scientist**
   * California Department of Public Health
   * Duties includes: Updates and improvements to template
@@ -71,6 +75,4 @@ Teaching
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+
