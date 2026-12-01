@@ -23,16 +23,16 @@ redirect_from:
 
 # Current Research Spaces
 * **UC Davis ReACH Equity T32 Fellow**
-  * Affiliated with the Betty Irene Moore School of Nursing
-  * 
+  * Affiliated with the Betty Irene Moore School of Nursing 
+  * Centered research on the criminal-legal system and system-impacted populations, interactions with police, and legal interventions among the Asian, Native Hawaiian, and Pacific Islander populations. 
 * **CalVIP Research Assistant**
-*   Affiliated with the Center for Violence Prevention
+  * Affiliated with the Center for Violence Prevention
 * **Brazil Lab Research Assistant**
 * **Center for Poverty and Inequality Research**
   * Nominated by Prof. Noli Brazil and Prof. Michelle Ko for participation
 
 # Workplaces
-<hr>
+<hr> 
 * **Health Equity Research Scientist**
   * California Department of Public Health
   * Duties includes: Updates and improvements to template
@@ -50,12 +50,44 @@ redirect_from:
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Dashboards and Automation
+  * ArcGIS
+  * Tableau
+  * PowerBI
+  * RShiny
+  * PowerApps
+* Epidemiology
+  * Case Definition Standardization
+  * Causal Inference and Directed Acyclic Graph Modeling
+  * Genomic Epi
+  * Legal Epi
+  * Network Analysis
+  * Surveillance System Evaluations
+* Health Equity Methods
+  * Community-Engaged Research
+  * Critical Public Health Praxis Studies
+  * Disability Accessibility in Data
+  * Structural and Historical Theoretical Frameworks and Praxis
+* Public Health Frameworks
+  * Community health assessments
+  * Case Investigations and Interviews
+  * Conceputal Frameworks
+  * Program Evaluations
+* Programming
+  * Advanced: SAS, R, RMarkdown/Markdown
+  * Proficient: Python, 
+  * Developing: Git, SQL
+  * API Queries, Refined workflows with artifical intelligence, automated reports
+* Quantitative Research
+  * Descriptive Analyses
+  * Logistic Regression
+  * Weighted sampling, proc survey
+  * Spatial Regression
+* Qualitative Research
+  * Thematic Research
+  * Member Checking
+  * Reflexive Methods
+
 
 Publications
 ======

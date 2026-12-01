@@ -5,7 +5,7 @@ collection: publications
 category: grey-literature
 permalink: /publication/CDPH-HEBTN-Part2
 excerpt: 'In California, 34.0% of adults living at below 200% of the Federal Poverty Level have a personal or household history of arrest or booking, higher than their population share of 29.8%.'
-date: 2026-05-31
+date: 2025-05-31
 venue: 'California Department of Public Health'
 siteurl: 'https://www.cdph.ca.gov/Programs/OHE/Pages/HERSS/Data-and-Publications/Beyond-the-Numbers.aspx'
 paperurl: 'https://www.cdph.ca.gov/Programs/OHE/CDPH%20Document%20Library/HERSS/Beyond-the-Numbers/OHE_BeyondTheNumbers_Issue2.pdf'
