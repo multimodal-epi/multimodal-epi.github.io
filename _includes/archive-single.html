@@ -47,9 +47,9 @@
         {% endif %}
 
     {% if post.excerpt and site.read_more != 'enabled' %}
-    <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>
+    {{ post.excerpt | markdownify }}
     {% elsif post.excerpt and site.read_more == 'enabled' %}
-    <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}<p><strong><a href="{{ base_path }}{{ post.url }}" rel="permalink">Read more</a></strong></p></div>
+    <div>{{ post.excerpt | markdownify }}<p><strong><a href="{{ base_path }}{{ post.url }}" rel="permalink">Read more</a></strong></p></div>
     {% endif %}
     
     {% include /components/citations.html
