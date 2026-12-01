@@ -26,11 +26,11 @@ redirect_from:
 * **UC Davis ReACH Equity T32 Fellow**
   * Affiliated with the Betty Irene Moore School of Nursing 
   * Centered research on the criminal-legal system and system-impacted populations, interactions with police, and legal interventions among the Asian, Native Hawaiian, and Pacific Islander populations. 
-* **CalVIP Research Assistant**
-  * Affiliated with the Center for Violence Prevention
-* **Brazil Lab Research Assistant**
+* **Center for Violence Prevention**
+  * Assisting in the CalVIP Research Subcommittee.
+* **Brazil Labt**
 * **Center for Poverty and Inequality Research**
-  * Nominated by Prof. Noli Brazil and Prof. Michelle Ko for participation
+  * Nominated by Prof. Noli Brazil and Prof. Michelle Ko for presenting works related to social inequality.
 
 # Workplaces
 <hr> 
@@ -51,45 +51,31 @@ redirect_from:
   * Duties included: Infectious disease case investigations, health officer newsletters, flu-loan reporting program, PHAB Accreditation Surveys
   * Public Health Events: Norovirus Multi-school outbreak
   
-Skills
+Toolbox
 ======
 * Dashboards and Automation
-  * ArcGIS
-  * Tableau
-  * PowerBI
-  * RShiny
-  * PowerApps
+  * Programs: ArcGIS, Tableau, PowerBI, RShiny, PowerApps
 * Epidemiology
-  * Case Definition Standardization
-  * Causal Inference and Directed Acyclic Graph Modeling
-  * Genomic Epi
-  * Legal Epi
-  * Network Analysis
-  * Surveillance System Evaluations
-* Health Equity Methods
-  * Community-Engaged Research
-  * Critical Public Health Praxis Studies
+  * Types of Epi: Genomic, Legal, Outbreak, Social Epi
+  * Methods: Observational Studies, Descriptive Analyses
+  * Relevant Expertise: Case Definition Standardization, Causal Inference and Directed Acyclic Graph Modeling, Network Analysis, Surveillance System Evaluations
+* Health Equity
+  * Methods: Community-Engaged Research
+  * Frameworks: Critical Public Health Praxis Studies, Structural and Historical Theoretical Frameworks and Praxis
   * Disability Accessibility in Data
-  * Structural and Historical Theoretical Frameworks and Praxis
-* Public Health Frameworks
-  * Community health assessments
-  * Case Investigations and Interviews
-  * Conceputal Frameworks
-  * Program Evaluations
+* Public Health
+  * Methods: Community health assessments, Case Investigations and Interviews, Program Evaluations
+  * Tools: Conceputal Frameworks, Program Evaluations
 * Programming
   * Advanced: SAS, R, RMarkdown/Markdown
   * Proficient: Python, 
   * Developing: Git, SQL
   * API Queries, Refined workflows with artifical intelligence, automated reports
 * Quantitative Research
-  * Descriptive Analyses
-  * Logistic Regression
-  * Weighted sampling, proc survey
-  * Spatial Regression
+  * Methods: Logistic regression, spatial regression, weighted sampling
+  * Tools: SAS, R, Proc Survey
 * Qualitative Research
-  * Thematic Research
-  * Member Checking
-  * Reflexive Methods
+  * Methods: Thematic Research, Member Checking, Reflexivity
 
 
 Publications
