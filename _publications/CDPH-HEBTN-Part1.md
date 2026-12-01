@@ -5,7 +5,7 @@ collection: publications
 category: grey-literature
 permalink: /publication/CDPH-HEBTN-Part2
 excerpt: 'The California Health Interview Survey (CHIS) estimates that 10.8% of all adults in California have ever been arrested or booked for breaking the law.'
-date: 2024-05
+date: 2024-05-30
 venue: 'California Department of Public Health'
 siteurl: 'https://www.cdph.ca.gov/Programs/OHE/Pages/HERSS/Data-and-Publications/Beyond-the-Numbers.aspx'
 paperurl: 'https://www.cdph.ca.gov/Programs/OHE/CDPH%20Document%20Library/HERSS/Beyond-the-Numbers/OHE_BeyondTheNumbers_Issue1.pdf'
