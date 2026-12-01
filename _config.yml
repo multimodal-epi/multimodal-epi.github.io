@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Jason Singson"
   pronouns         : "he/him/siya" 
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : "Applied Epidemiologist in infectious Disease and social epi. Grounded in health equity and critical Asian American studies lens. Also a nerdy Filipino community-organizer who loves the Dodgers and Catholic social teaching."
   location         : "California Coastal Megaregion"
   employer         : "University of California, Davis"
   uri              : # URL
@@ -57,7 +57,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
