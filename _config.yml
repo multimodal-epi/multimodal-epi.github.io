@@ -87,7 +87,11 @@ publication_category:
   books:
     title: 'Books'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Articles'
+  collaborations:
+    title: 'Collaborations and Group Authorship'
+  grey-literature:
+    title: "Grey LIterature, Government Reports, Data Briefs'
   conferences:
     title: 'Conference Papers'
 
