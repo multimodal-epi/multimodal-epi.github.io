@@ -10,7 +10,6 @@ redirect_from:
 {% include base_path %}
 
 # Education
-<hr>
 * **University of California, Davis**
   * **PhD in Public Health Sciences, Expected 2028**
     Emphasis in Computational Social Science
@@ -33,12 +32,12 @@ redirect_from:
   * Nominated by Prof. Noli Brazil and Prof. Michelle Ko for presenting works related to social inequality.
 
 # Workplaces
-<hr> 
-* **California Department of Public Health** <br> **Health Equity Research Scientist**
+* **California Department of Public Health**
+**Health Equity Research Scientist**
     * Research Areas: Justice involvement/criminal-legal system, Workforce Representation
     * Duties includes: Survey analysis, bill analysis, advising on methodologies and data collection policies, health equity indicators, section webiste
     * Public Health Events: COVID-19, Mpox <br>
-CSTE Applied Epidemiology Fellow**
+**CSTE Applied Epidemiology Fellow**
     * Research Areas: MIS-C, health equity, disability and immunocompromised populations 
     * Duties included: MIS-C Data Reporting, data management, questionnaire development, outbreak response
     * Public Health Events: COVID-19, Mpox, Multinational outbreak of Hepatitis A in berries
