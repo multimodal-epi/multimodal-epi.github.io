@@ -23,8 +23,8 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
-  name             : "Jason Singson"
+  avatar           : "Singson_BW_headshot.JPG"
+  name             : "Jason R. Singson, MPH"
   pronouns         : "he/him/siya" 
   bio              : "Applied Epidemiologist in infectious Disease and social epi. Grounded in health equity and critical Asian American studies lens. Also a nerdy Filipino community-organizer who loves the Dodgers and Catholic social teaching."
   location         : "California Coastal Megaregion"
