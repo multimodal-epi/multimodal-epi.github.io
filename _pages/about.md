@@ -11,7 +11,7 @@ Jason R. Singson is an applied epidemiologist trained in Emergency Preparedness,
 
 His methods and data are grounded through his Filipino community, Catholic social teaching and liberation theology, allyship and solidarity, and social justice in the hopes of creating a society that serves and benefits all. In his free time, you can see him bowling, experimenting with different coffee beans, and starting a track and field race.
 
-He holds the golden rule of track and field starters in all aspects of life: "No athlete is allowed to gain an unfair advantage, and no athlete should have to suffer an unfair disadvantage."
+He loves how golden rule of track and field starters parallels his work in health equity: "No athlete is allowed to gain an unfair advantage, and no athlete should have to suffer an unfair disadvantage."
 
 # Why "multimodal-epi":
 I adopted the moniker "multimodal-epi" as a result of my wildly growing skillset that came about after my response to the pandemic and my love for multiple modes of public transit and last-mile transportation. I find that I also have multiple modes when it comes to research. While primarily trained in infectious disease and outbreak epidemiology, responding to COVID-19 made me have to quickly learn so many more tools including social network analysis, genomic epi, and social epi methods. Since then, I find myself as a mixed-methodologist, performing quantitative and qualitative work with growing experience in spatial methods, different modes of qualitative work, and advanced multi-level models and regression.
