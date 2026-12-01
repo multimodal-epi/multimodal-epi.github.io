@@ -28,29 +28,27 @@ redirect_from:
   * Centered research on the criminal-legal system and system-impacted populations, interactions with police, and legal interventions among the Asian, Native Hawaiian, and Pacific Islander populations. 
 * **Center for Violence Prevention**
   * Assisting in the CalVIP Research Subcommittee.
-* **Brazil Labt**
+* **Brazil Lab**
 * **Center for Poverty and Inequality Research**
   * Nominated by Prof. Noli Brazil and Prof. Michelle Ko for presenting works related to social inequality.
 
 # Workplaces
 <hr> 
-* **Health Equity Research Scientist**
-  * California Department of Public Health
+* **California Department of Public Health** <br> **Health Equity Research Scientist**
     * Research Areas: Justice involvement/criminal-legal system, Workforce Representation
-  * Duties includes: Survey analysis, bill analysis, advising on methodologies and data collection policies, health equity indicators, section webiste
-  * Public Health Events: COVID-19, Mpox
+    * Duties includes: Survey analysis, bill analysis, advising on methodologies and data collection policies, health equity indicators, section webiste
+    * Public Health Events: COVID-19, Mpox <br>
+CSTE Applied Epidemiology Fellow**
+    * Research Areas: MIS-C, health equity, disability and immunocompromised populations 
+    * Duties included: MIS-C Data Reporting, data management, questionnaire development, outbreak response
+    * Public Health Events: COVID-19, Mpox, Multinational outbreak of Hepatitis A in berries
 
-* **CSTE Applied Epidemiology Fellow**
-  * California Department of Public Health
-  * Research Areas: MIS-C, health equity, disability and immunocompromised populations 
-  * Duties included: MIS-C Data Reporting, data management, questionnaire development, outbreak response
-  * Public Health Events: COVID-19, Mpox, Multinational outbreak of Hepatitis A in berries
+* **County of Yolo, Health and Human Services Agency** <br>**Community Health Assistant**
+    * Duties included: Infectious disease case investigations, health officer newsletters, flu-loan reporting program, PHAB Accreditation Surveys
+    * Public Health Events: Norovirus Multi-school outbreak
 
-* **Community Health Assistant**
-  * County of Yolo, Health and Human Services Agency
-  * Duties included: Infectious disease case investigations, health officer newsletters, flu-loan reporting program, PHAB Accreditation Surveys
-  * Public Health Events: Norovirus Multi-school outbreak
-  
+
+
 Toolbox
 ======
 * Dashboards and Automation
