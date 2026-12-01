@@ -93,7 +93,7 @@ publication_category:
   grey-literature:
     title: "Grey LIterature, Government Reports, Data Briefs'
   conferences:
-    title: 'Conference Papers'
+    title: 'Conferences'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
