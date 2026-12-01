@@ -1,5 +1,5 @@
 ---
-title: "Multisystem Inflammatory Syndrome in Children—United States, February 2020–July 2021. Clinical Infectious Diseases"
+title: "Serial Interval and Incubation Period Estimates of Monkeypox Virus Infection in 12 Jurisdictions, United States, May–August 2022"
 contributedhow: '2022 Mpox Outbreak Response Team'
 collection: publications
 category: collaborations
