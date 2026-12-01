@@ -14,7 +14,7 @@ His methods and data are grounded through his Filipino community, Catholic socia
 He holds the golden rule of track and field starters in all aspects of life: "No athlete is allowed to gain an unfair advantage, and no athlete should have to suffer an unfair disadvantage."
 
 # Current Projects
-======
+
 I am involved in several research projects across several areas and disciplines. 
 
 * Graduate Work
@@ -22,11 +22,13 @@ I am involved in several research projects across several areas and disciplines.
   * Area-Based Indices and their use among ANHPI Populations (supervising: Prof. Noli Brazil)
 * Affiliated Projects:
   * California Violence Intervention Program Research Subcommittee
-    * Qualitative analysis on California's Violence Intervention Programs
+    * Qualitative analysis on California's Violence Intervention Programs (supervising: Prof. Nicole Kravitz-Wirtz and Prof. Shani Buggs)
   * Neighborhood Lab (Prof. Noli Brazil)
     * ALPR Analysis
 
 
 # Community Comes First!
-======
 I organize in the Bay Area and nationally! 
+
+# Outside Public Health
+* [Singasongpoetry](https://singasongpoetry.weebly.com) - Jason's poetry outlet and publishing website
