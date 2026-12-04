@@ -1,6 +1,6 @@
 ---
 title: "Filipino Worker Profiles"
-excerpt: "Development of worker profiles among working-class Filipinos <br/><img src='/images/500x300.png'>"
+excerpt: "Development of worker profiles among working-class Filipinos <br/><img src='/images/FilAm_Picket.jpg'>"
 collection: portfolio
 ---
 
