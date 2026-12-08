@@ -5,4 +5,5 @@ collection: portfolio
 ---
 
 [Residential Facility Profile](https://multimodal-epi.github.io/portfolio/CDSS_Spatial.html)
+
 [License Nursing Facility Profile](https://multimodal-epi.github.io/portfolio/SNF_Spatial.html)
