@@ -4,4 +4,4 @@ excerpt: "Development of social determinant of health population profiles ground
 collection: portfolio
 ---
 Photo: Sou
-[Long Term Care Facility Profile](https://multimodal-epi.github.io/portfolio/LTCF_Spatial.html)
+[Long Term Care Facility Profile](https://multimodal-epi.github.io/portfolio/CDSS_Spatial.html)
