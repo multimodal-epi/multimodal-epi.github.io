@@ -5,6 +5,4 @@ collection: portfolio
 permalink: /FilAm-Profiles/
 ---
 
-[Residential Facility Profile](https://multimodal-epi.github.io/portfolio/CDSS_Spatial.html)
-
-[License Nursing Facility Profile](https://multimodal-epi.github.io/portfolio/SNF_Spatial.html)
+[Long Term Care Facility Map](https://multimodal-epi.github.io/portfolio/FilAm-Profiles/LTCF_Spatial.html)
