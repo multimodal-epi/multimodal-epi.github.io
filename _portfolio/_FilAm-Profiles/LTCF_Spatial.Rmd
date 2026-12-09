@@ -4,9 +4,8 @@ author: "Jason Singson"
 date: "2026-12-08"
 permalink: /FilAm-Profiles/LTCF_Spatial/
 output: 
-  github_document:
+  html_document:
     toc: true
-always_allow_html: true
 ---
 
 
