@@ -1,5 +1,9 @@
-Long Term Care - California
-================
+---
+permalink: /portfolio/FilAm-Profiles/LTCF_Spatial/
+title: "LTCF Spatial Map"
+author_profile: true
+
+---
 Jason Singson
 2026-12-08
 
