@@ -1,0 +1,243 @@
+---
+title: "Long Term Care - California"
+author: "Jason Singson"
+date: "2026-12-08"
+output: 
+  github_document:
+    toc: true
+always_allow_html: true
+---
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+pkg<-c("tidyverse", "sf","spatialreg","spdep","tmap", "gstat", "dismo","terra", "dplyr", "spatstat","dbscan", "RColorBrewer", "openxlsx", "janitor", "jsonlite","maps","tigris","tidycensus","DT")
+lapply(pkg, library, character.only=TRUE)
+
+library(gstat)
+library(stringr)
+library(mapview)
+library(ndi)
+library(mgcv)
+library(leaflet)
+library(leafpop)
+```
+
+# Care Facilities
+
+Long Term Care Facilities that we generally hear about are legally considered "Adult Residential Facilities" or "Residential Care Facilities for the Elderly." The key distinction are that they are regulated by California Department of Social Services and are subject to different health and safety, life safety, and staffing regulations compared to facilities regulated under Medicaid (Skilled Nursing Facilities).
+
+These facilities can really range from very large facilities to small houses with live-in caregivers. See article by Nasol and Francisco-Menchavez entitled ["Filipino Home Care Workers: Invisible Frontline Workers in the COVID-19 Crisis in the United States.](https://journals.sagepub.com/doi/full/10.1177/00027642211000410)"
+
+# Licensed Facilites, Nursing Facilities
+The provided facilities are sourced from CDPH's Licensing and Certification data.
+
+Typically, these long-term care facilities are licensed by Centers for Medicare and Medicaid Services (CMS) as clients here are required to be staffed by healthcare providers. Minimum staffing ratios are typically needed for these facilities. Facilities licensed to CMS are held to a higher standard for health and safety, but are subjected to similar problems in the LTCF industry. Overall, we know these facilities through its predominant form "skilled nursing facilities" that are typically called "nursing homes."
+
+These facilities are where patients often who are discharged from hospital or operations will reside for recovery - known as acute or sub-acute care. However, patients may reside long-term due to lifelong disability or ailment, especially after a medical event like a stroke.
+
+
+
+```{r fac, include=FALSE}
+
+mapviewOptions(basemaps = c("Esri.WorldGrayCanvas","Stadia.AlidadeSmoothDark","OpenStreetMap", "Esri.WorldImagery", "OpenTopoMap"))
+
+cdss_data<-st_read("C:\\Users\\jrcsi\\Desktop\\Mutual Aid\\Clinics\\CDSS_CCL_Facilities_7511929279770061755.geojson") %>% filter(FAC_LATITUDE > 0.1)
+
+table(cdss_data$FAC_TYPE_DESC)
+summary(cdss_data)
+
+cdss_data_final<-cdss_data %>% filter(str_detect(FAC_TYPE_DESC,"ADULT RESIDENTIAL|ELDERLY")) %>%
+  mutate(FAC_TYPE_DESC = case_when(
+    str_detect(FAC_TYPE_DESC,"ADULT RESIDENTIAL") ~ "Adult Residential",
+    str_detect(FAC_TYPE_DESC,"ELDERLY") ~ "RCFE"           
+  )) %>% dplyr::select(-c(STATUS, CLIENT_SERVED, RES_STATE, FAC_LATITUDE, FAC_LONGITUDE, TYPE))
+
+
+cdss_data_map <- cdss_data_final %>% st_transform(crs=4326)
+
+```
+
+```{r snf, include=FALSE}
+
+
+snf_data<-read.csv("https://data.chhs.ca.gov/dataset/59d9abe7-2664-407a-a5aa-f89a866f3381/resource/641c5557-7d65-4379-8fea-6b7dedbda40b/download/current-healthcare-facility-listing20261201.csv")
+
+summary(snf_data)
+
+snf_data_final<-snf_data %>% filter(str_detect(LICENSE_TYPE_DESC,"Long Term Care Facility")) %>% dplyr::select(c(FACILITY_NAME, LICENSE_NUM, DBA_ADDRESS1, DBA_CITY, DBA_ZIP_CODE, TOTAL_NUMBER_BEDS, FACILITY_STATUS_DESC, LICENSE_TYPE_DESC, LICENSE_CATEGORY_DESC, LATITUDE, LONGITUDE)) %>% filter(LICENSE_NUM != "550002640")
+
+snf_map<-st_as_sf(snf_data_final, coords=c("LONGITUDE","LATITUDE"), crs=4326)
+
+
+```
+
+
+```{r census_key, include=FALSE}
+
+#census_api_key("942e19172bc21634ee3b1f4a2a4cc1ac9bd115b1")
+#readRenviron("~/.Renviron")
+```
+
+```{r cars, include=FALSE}
+#View(load_variables(year_define, "acs5"))
+```
+
+```{r tract, include=FALSE}
+# tract_b02015<- get_acs(
+#   show_call=TRUE,
+#   state="CA",
+#   geography="tract",
+#   table="B02015",
+#   survey="acs5",
+#   year=year_define,
+#   output="wide",
+#   moe_level=95)
+
+
+```
+
+```{r calc, include=FALSE}
+# calc_acs_b02015<-function(df, num_var, den_var){
+#   numE<-sym(paste0(num_var,"E"))
+#   numM<-sym(paste0(num_var,"M"))
+#   denE<-sym(paste0(den_var,"E"))
+#   denM<-sym(paste0(den_var,"M"))
+#   
+#   df %>%
+#     dplyr::select(
+#       GEOID,
+#       NAME,
+#       numE,
+#       numM,
+#       denE,
+#       denM
+#     ) %>%
+#     mutate(
+#       overall = (!!numE / !!denE),
+#       
+#       #converst MOE ->SE
+#       num_SE = (!!numM) / 1.96,
+#       den_SE = (!!denM) / 1.96,
+#       
+#     SE = 
+#       (1 / !!denE) *
+#       sqrt(
+#         num_SE^2 - 
+#           (((!!numE)^2 / (!!denE)^2) * den_SE^2)
+#            ),
+#     #define reliable estimates
+#     RSE = SE/overall*100,
+#     RSE_unreliable = case_when(RSE >= 30 ~ "YES",
+#                                RSE<30 ~ "NO"),
+#     #95% Confidence interval
+#     l95 = overall - (SE * 1.96),
+#     u95 = overall + (SE * 1.96)
+#   
+#     ) %>%
+#     mutate(
+#       overall = case_when(
+#         !!denE ==0 ~ NA,
+#         TRUE~overall),
+#       l95 = case_when(
+#         !!denE == 0 ~ NA,
+#         TRUE & l95 >=0 ~l95,
+#         TRUE & l95 <0 ~ 0),
+#       u95 = case_when(
+#         !!denE == 0 ~ NA,
+#         TRUE & u95 <=100 ~u95,
+#         TRUE & u95 >100 ~ 100),
+#       SE = case_when(
+#         !!denE == 0 ~ NA,
+#         TRUE ~ SE),
+#       RSE = case_when(
+#         !!denE == 0 ~ NA,
+#         TRUE ~ RSE),
+#       overall=round(overall,3)*100,
+#       l95 = round(l95,3)*100,
+#       u95 = round(u95,3)*100,
+#       SE = round(SE,6),
+#       RSE = round(RSE,6)
+#     ) %>%
+#     rename(
+#       Percent = overall,
+#       Lower_95_CI = l95,
+#       Upper_95_CI = u95,
+#       Standard_Error = SE,
+#       Relative_Standard_Error = RSE,
+#       Census_Est = B02015_012E,
+#       Census_Denom = B02015_001E,
+#       Statistically_unreliable = RSE_unreliable) %>%
+#     dplyr::select(GEOID, NAME,Percent,Lower_95_CI, Upper_95_CI, Standard_Error,Relative_Standard_Error,Census_Est,Census_Denom, Statistically_unreliable)
+# 
+# }
+# 
+# tract_b02015_df <-calc_acs_b02015(
+#   df=tract_b02015,
+#   num_var = "B02015_012",
+#   den_var = "B02015_001"
+# )
+# 
+# tracts<-tracts("CA", cb = TRUE) %>% dplyr::select(GEOID, geometry)
+# 
+# 
+# tracts_fil <- st_as_sf(left_join(tract_b02015_df, tracts, by="GEOID")) %>% filter(Census_Est >0)
+
+
+```
+
+
+```{r map, include=FALSE}
+#mapview(cdss_data_final, zcol = "FAC_TYPE_DESC") +
+#  mapview(snf_map, zcol = "LICENSE_CATEGORY_DESC", map.types=c("Esri.WorldGrayCanvas")) 
+#+ mapview(tracts_fil, zcol="Census_Est", at=c(1,18,39,69,119,202,411, 4762))
+
+#quantile(tracts_fil$Census_Est, probs=seq(0, 1, by=.15))
+#max(tracts_fil$Census_Est)
+
+
+```
+# Map of Facilities
+```{r leaflet_map}
+
+pal <- colorFactor(palette = c("red", "blue"), 
+                   levels = c("Adult Residential", "RCFE"))
+
+pal2 <- colorFactor(palette = c("darkgreen", "orange","purple","pink"), 
+                   levels = c("Skilled Nursing Facility", "Congregate Living Health Facility", "ICF/Dev. Disabled", "Hospice Facility"))
+
+leaflet() %>%
+  addProviderTiles(providers$Esri.WorldStreetMap)%>%
+  addCircleMarkers(data=snf_map, color = ~pal2(as.factor(LICENSE_CATEGORY_DESC)), popup=popupTable(snf_map), stroke=FALSE, fillOpacity = 0.5, radius=3) %>%
+  addCircleMarkers(data=cdss_data_map, color = ~pal(as.factor(FAC_TYPE_DESC)), popup =popupTable(cdss_data_map), stroke=FALSE, fillOpacity = 0.5, radius=3) %>%
+  addLegend(pal=pal, values=c("Adult Residential", "RCFE")) %>%
+  addLegend(pal=pal2, values=c("Skilled Nursing Facility", "Congregate Living Health Facility", "ICF/Dev. Disabled", "Hospice Facility"))
+
+
+```
+
+
+
+
+
+
+
+
+
+```{r ipums, include=FALSE}
+
+"The following map displays Census Tracts in California (smallest unit of geography available) and the estimated number of Filipinos within the Census Tract. As you click on each Census Tract, the percentage of Filipinos is displayed as percent of Asians who identify as Filipino within the Census Tract. We also display a 95% Confidence interval of the percentage to show the statistical variability in the estimate. Please note statistically unreliable estimates, using the Statistically_unreliable variable.
+
+We also display ARFs or RFCEs in the map, which displays publicly available facility information, including facility capacity.
+
+Coloring is numbered by breaking down the range of Filipinos within a Census tract by ever 15th percentitle, ignoring Census Tracts that are considered to have no Filipinos.
+1 - 18, 15th Percentile 
+18 - 39, 30th Percentile
+39 - 69, 45th Percentile 
+69 - 119, 60th Percentile
+119 - 202, 75th Percentile
+202 - 411, 90th Percnetile
+Greater than 411, up to 99th Percentile"
+
+```
